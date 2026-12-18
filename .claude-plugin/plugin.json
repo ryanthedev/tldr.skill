@@ -1,0 +1,19 @@
+{
+  "name": "tldr",
+  "version": "1.0.0",
+  "description": "Action-first, plain-English agent replies inspired by i-have-adhd and structural ASD-STE100.",
+  "author": {
+    "name": "r"
+  },
+  "license": "MIT",
+  "keywords": [
+    "output-style",
+    "communication",
+    "tldr",
+    "asd-ste100",
+    "concise",
+    "claude-code",
+    "codex",
+    "gemini"
+  ]
+}
